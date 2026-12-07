@@ -42,7 +42,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **C14.** After *the*, *a*, *no*, *good*, *an*: noun → stress at the **front**. After *please*, *can*, *did anyone*, *to*: verb → stress at the **back**.
 
-**C15.** All six are in the Day 2 table of 30 words. One of them sounds like money. One sounds like a sweet food. One starts with a **k** sound in the middle.
+**C15.** All six are in the Day 2 table of 30 words. One of them sounds like money. One sounds like a sweet food. One has a **k** sound in the middle, where you might expect *ch*.
 
 ---
 
@@ -50,7 +50,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **D16.** Look at Day 3, Task 2. The modern way is usually the **simplest** way: *I'm..., I'm from..., I'm interested in..., Could you please...?, I'll do my best.*
 
-**D17.** Count the mistakes as you go: **capital letters** (5: the first word, *I* three times... and some names), one **old formula**, one **word type** (*interest* → ?), one **tool name** without a capital, and one verb after *looking forward to*. (After *look forward to*, use the *-ing* form: *I'm looking forward to **meeting** you.*)
+**D17.** Count the mistakes as you go: **capital letters** (5: the first word, *i* twice, and two names), one **old formula**, one **word type** (*interest* → ?), one **tool name** without a capital, and one verb after *looking forward to*. (After *look forward to*, use the *-ing* form: *I'm looking forward to **meeting** you.*)
 
 **D18.** Say again; more slowly; what does ... mean; check (... Is that right?); spell; think.
 
