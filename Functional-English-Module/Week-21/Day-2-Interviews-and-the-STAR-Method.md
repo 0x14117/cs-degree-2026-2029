@@ -22,7 +22,7 @@ On Monday the twenty-eighth, the email came.
 >
 > *The interview will last about 45 minutes and will include competency-based questions, a short technical scenario, and a five-minute exercise in which you will explain a technical topic to a non-technical member of the panel.*
 >
-> *The panel will be Priya Shah (Head of Security), Ravi Menon (SOC Manager) and Joanne Pritchard (HR Business Partner).*
+> *The panel will be Priya Shah (Head of Security), Ravi Patel (IT Infrastructure Manager) and Joanne Pritchard (HR Business Partner).*
 >
 > *Kind regards,*
 > *Joanne Pritchard*
