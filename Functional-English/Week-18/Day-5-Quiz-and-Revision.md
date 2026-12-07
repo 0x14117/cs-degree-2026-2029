@@ -32,7 +32,7 @@ On Monday morning, Dr Okafor's reply arrived. It was long, for him.
 >
 > *— Dr O.*
 >
-> *P.S. I have one question. Six months ago, your first email to me began "I humbly beg to state". What happened?*
+> *P.S. In May, I told you about my first email in England, which began "I humbly beg to state". It took me three years to stop writing like that. It has taken you six months. What happened?*
 
 Bilal read it at his desk four times. Then he wrote back. He wrote three versions of the reply. The first was too long. The second sounded like a thank-you card. The third, which he sent, said:
 
@@ -56,7 +56,7 @@ Bilal smiled and nodded. He had understood his own name, and almost nothing else
 
 For the first time in five months, he felt for the sticky note in his notebook. ***SORRY, COULD YOU SAY THAT AGAIN?*** It was still there.
 
-> **Big question for you:** Dr Okafor asked what had happened between "I humbly beg to state" and this essay. Bilal's answer was a list of **people**, not lessons. Why do you think people matter so much in learning a language? Who are the people in **your** English, and what has each of them taught you?
+> **Big question for you:** Dr Okafor asked what had happened in six months. Bilal's answer was a list of **people**, not lessons. Why do you think people matter so much in learning a language? Who are the people in **your** English, and what has each of them taught you?
 
 ---
 
