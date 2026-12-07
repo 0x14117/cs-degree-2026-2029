@@ -14,7 +14,7 @@
 
 ## Our story: The patch (English, Chapter 23)
 
-Friday morning. Priya's board meeting was at 2 p.m. At 9:15, a new message appeared in the SOC channel, from Priya:
+Friday morning. Bilal didn't usually work on Fridays, but this week Jess had asked him to come in for an extra day, because of the patch. Priya's board meeting was at 2 p.m. At 9:15, a new message appeared in the SOC channel, from Priya:
 
 > *Two things for the board today, please, by 12:00:*
 > *1. Final status on the Amira incident (Marta).*
