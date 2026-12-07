@@ -26,7 +26,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **B8.** (a) *will* after *if*. (b) *would* after *if*. (c) *unless* already means *if not*. (d) zero conditional = present in both parts. (e) formal: *were* for all persons.
 
-**B9.** A second conditional says **the if part is not true now**. Check each *if* part against the facts. (a) Do we have MFA on StaffHub? (b) Are laptops encrypted? (c) Are backups offline? (d) and (e) are first conditionals: is the situation real and possible? Is the main part true? Two are true, three are false.
+**B9.** A second conditional says **the if part is not true now**. Check each *if* part against the facts. (a) Do we have MFA on StaffHub? (b) Are laptops encrypted? (c) Are backups offline? (d) and (e) are first conditionals: is the situation real and possible? Is the main part true? Three are true, two are false.
 
 **B10.** *in case* = to be ready **before** something might happen. *even if* = it doesn't change anything. *only if* = the one condition. *as long as* = if, and while, this is true. *unless* = if not.
 
