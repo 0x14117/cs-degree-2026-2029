@@ -292,7 +292,7 @@ In chat, there's no face and no voice. Short messages can sound much **colder** 
 - **Week 12:** BLUF: the question first.
 - **Yesterday:** emails. Chat is the fast, short cousin.
 - **Tomorrow:** the workshop: an escalation email and the Teams message that goes with it.
-- **Week 21:** incident communication: updates for managers, customers and the board.
+- **Week 24:** the capstone: an incident report and a board briefing, under pressure.
 
 ## End of English, Chapter 62
 

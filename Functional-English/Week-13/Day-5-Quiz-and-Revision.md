@@ -177,8 +177,8 @@ Marking for (b): **1** subject line with topic, status and need; **1** BLUF and 
 - **Week 11:** honest language and short questions.
 - **Week 12:** BLUF and plain English.
 - **Week 14:** bug reports and tickets: writing that someone else must act on, step by step.
-- **Week 18:** writing to customers and partners: the formal, external version of this week.
-- **Week 21:** incident communication, at every level.
+- **Week 21:** cover letters and emails to employers: the formal, external version of this week.
+- **Week 24:** the capstone: incident communication, from the SOC to the board.
 
 ## End of English, Chapter 65
 

@@ -230,7 +230,7 @@ Write in [PROGRESS.md](../PROGRESS.md), "My recordings": *Week 13, escalation ca
 - **Week 12:** BLUF, plain English, the ten-point diagnosis.
 - **Days 1 and 2:** emails and chat.
 - **Week 17:** security reports: the full, formal version of what you wrote today.
-- **Week 21:** incident communication: updates for managers, customers and the board.
+- **Week 24:** the capstone: an incident report and a board briefing, under pressure.
 
 ## End of English, Chapter 63
 

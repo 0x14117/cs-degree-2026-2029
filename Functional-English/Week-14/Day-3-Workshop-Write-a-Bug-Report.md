@@ -225,7 +225,7 @@ Write in [PROGRESS.md](../PROGRESS.md), "My recordings": *Week 14, NorthShare bu
 - **Week 13:** asking permission and escalating in one clear message.
 - **Days 1 and 2:** the bug report and responsible disclosure.
 - **Week 17:** security reports: each finding is a bug report with a risk rating and a recommendation.
-- **Week 19:** procedures and runbooks: steps that other people follow exactly.
+- **Week 23:** phrasal verbs at work: *set up, log in, roll out, raise a ticket*.
 
 ## End of English, Chapter 68
 

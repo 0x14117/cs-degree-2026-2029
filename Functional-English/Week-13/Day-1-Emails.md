@@ -313,7 +313,7 @@ You work in security. Your own emails should never look like the emails you trai
 - **Week 11:** short, numbered questions get honest answers.
 - **Week 12:** BLUF and plain English: every email.
 - **Tomorrow:** chat messages: shorter, faster, and with their own rules.
-- **Week 18:** writing to customers and external partners: formal emails.
+- **Week 21:** cover letters and emails to employers: formal English that gets a reply.
 
 ## End of English, Chapter 61
 

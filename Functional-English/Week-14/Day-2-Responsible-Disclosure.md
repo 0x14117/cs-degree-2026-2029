@@ -250,7 +250,7 @@ The reader may be a small-business owner who has never heard the word *vulnerabi
 - **Week 13:** emails to people you don't know: subject lines, short first messages, *Dear / Hello*, *Kind regards*.
 - **Yesterday:** the bug report: steps, expected and actual, evidence.
 - **Tomorrow:** the workshop: a complete bug report.
-- **Week 18:** writing to customers and external partners.
+- **Week 21:** writing to people you don't know: cover letters and LinkedIn.
 - **Your degree:** ethics, law and professional practice in cyber security. Disclosure is where all three meet.
 
 ## End of English, Chapter 67
