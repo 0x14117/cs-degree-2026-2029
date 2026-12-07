@@ -10,7 +10,7 @@
 
 - **Yesterday:** 20 exercises. Bilal got 18/20: *make a choice* (a hidden verb in short words) and 81 words when the limit was 70. On Sunday, his first DNS explanation failed the Graham test with three twelve-year-olds; his second, with a phone book, led Hira to ask about DNS spoofing.
 - **Today:** revise the week, a 30-minute quiz, then mark it.
-- **Next week:** **emails and chat**: subject lines, the first line, requests, replies, follow-ups, saying no politely, Teams and Slack, and when to pick up the phone instead. And a workshop where you write five real work emails.
+- **Next week:** **emails and chat**: subject lines, the first line, requests, replies, follow-ups, saying no politely, Teams and Slack, and when to pick up the phone instead. And a workshop where you write an escalation email and the Teams message that goes with it.
 
 ## Our story: A bigger wall (English, Chapter 60)
 

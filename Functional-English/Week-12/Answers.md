@@ -80,7 +80,7 @@ Mark your answers in a different colour. When an answer is wrong, read the **rea
 
 ### Task 3: Section 7: Remote Working
 
-**Diagnosis:** almost all ten. No topic sentence (1); several rules in one sentence (2, 10); long words (*utilisation, aforementioned, in the absence of*); hidden verbs (*the avoidance of the use of, the maintenance of, the prevention of the viewing of*); waste (*including but not limited to, furthermore*); vague (*appropriate measures, without undue delay*: how fast? to whom?); passive without owner (*must be reported*: by whom? to whom?); one sentence of **116** words.
+**Diagnosis:** almost all ten. No topic sentence (1); several rules in one sentence (2, 10); long words (*utilisation, aforementioned, in the absence of*); hidden verbs (*the avoidance of the use of, the maintenance of, the prevention of the viewing of*); waste (*including but not limited to, furthermore*); vague (*appropriate measures, without undue delay*: how fast? to whom?); passive without owner (*must be reported*: by whom? to whom?); one sentence of **129** words.
 
 **The rules (five):** (1) always use the VPN for internal systems; (2) don't use public Wi-Fi without the VPN; (3) don't leave laptops alone in public places or cars; (4) don't let others see confidential information, including people at home; (5) report loss or theft quickly.
 

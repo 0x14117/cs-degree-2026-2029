@@ -81,7 +81,7 @@ Every week folder has **7 files**: `Day-1`, `Day-2`, `Day-3-Workshop`, `Day-4-Pr
 | 9 | [Reading skills; reading docs, CVEs and advisories](Week-09/) | Read a real CVE and explain it | **Ready** |
 | 10 | [Joining ideas: linking words and relative clauses](Week-10/) | Join short sentences into a clear explanation | **Ready** |
 | 11 | [The passive voice and conditionals (if...)](Week-11/) | Explain a vulnerability: cause, condition, effect | **Ready** |
-| 12 | [The paragraph and plain English](Week-12/) | Rewrite a messy paragraph | Coming |
+| 12 | [The paragraph and plain English](Week-12/) | Rewrite a messy paragraph | **Ready** |
 | 13 | [Emails and chat messages at work](Week-13/) | Escalation email and Teams message | Coming |
 | 14 | [Bug reports, tickets and responsible disclosure](Week-14/) | Write a bug report | Coming |
 | 15 | [Summarising, paraphrasing and citing sources](Week-15/) | Summarise an advisory for a manager | Coming |
