@@ -169,7 +169,7 @@ Then he did something he hadn't planned. "Kev," he said, "can you say *brute for
 (d) *Kindly do the needful.*
 (e) *I will try my level best.*
 
-**D17 🟠** Find and correct **eight** mistakes in this Teams introduction. (Look for: capital letters, word types, old formulas, missing words.)
+**D17 🟠** Find and correct **nine** mistakes in this Teams introduction. (Look for: capital letters, word types, old formulas, missing words.)
 
 > *hi everyone, myself sana and i have just joined the IT team. I am from lahore and i am studying computer science. I am very interest in cloud security and python. Outside work I enjoy cooking. I am looking forward to work with you all.*
 
@@ -237,7 +237,7 @@ He got **17 out of 20**.
 
 He lost one mark on C13: he wrote *de-VE-lo-per*, correct, but then *A-na-lyst*, and he'd written *a-NA-lyst*. He pressed 🔊 three times. *AN-a-list.*
 
-He lost one mark on D17: he found seven mistakes, not eight. He'd missed *looking forward to **work*** → *to **working***. He didn't know that rule. He wrote it on his "My mistakes" page with a question mark. *Why -ing after "to"? Ask Marta.*
+He lost one mark on D17: he found eight mistakes, not nine. He'd missed *looking forward to **work*** → *to **working***. He didn't know that rule. He wrote it on his "My mistakes" page with a question mark. *Why -ing after "to"? Ask Marta.*
 
 And he lost one mark on B10, because he'd fixed *access to* but not *with a weak*. *A weak... what?* A weak password. Of course.
 
