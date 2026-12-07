@@ -8,7 +8,7 @@
 
 ## Yesterday, today, tomorrow
 
-- **Yesterday:** the workshop: Kev's stand-up repaired, your own stand-up recorded, D/A/Q/! notes from a real meeting, the Leeds firewall role-play, and a meeting that you chaired yourself. Marta went to Croatia, and Bilal ran the stand-up and interrupted Kev, kindly.
+- **Yesterday:** the workshop: Kev's stand-up repaired, your own stand-up recorded, D/A/Q/! notes from a real meeting, the Leeds firewall role-play, and a meeting that you chaired yourself. Marta was in the mountains, and Bilal ran the stand-up and interrupted Kev, kindly.
 - **Today:** 20 exercises on your own: listening (weak forms, connected speech, clarifying), meeting language (stand-ups, agreeing and disagreeing, interrupting), indirectness, and stress and intonation, with two full tasks.
 - **Tomorrow:** the quiz, and revision.
 

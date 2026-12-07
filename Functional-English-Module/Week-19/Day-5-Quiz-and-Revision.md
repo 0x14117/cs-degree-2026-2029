@@ -14,7 +14,7 @@
 
 ## Our story: Lunch and learn (English, Chapter 95)
 
-On Monday morning, Marta came back from Croatia with a tan, a bag of dried figs for the SOC, and a list.
+On Monday morning, Marta came back from Poland with a tan, a bag of *krówki* (Polish fudge sweets) for the SOC, and a list.
 
 She read the stand-up notes from the last two weeks first, before her emails. Bilal watched her from his desk. She read slowly, with her red pen in her hand, and she didn't use it once.
 
@@ -36,7 +36,7 @@ Bilal's stomach dropped through the floor, through the building, and into the Me
 
 "Me? In front of everyone?"
 
-"Five minutes. Then questions. About eighty people, half of them on video." She paused. "You found the two domains. You wrote the warning email I approved on Friday; it was the clearest one we've ever sent. And you ran the stand-up for two weeks without anyone noticing Marta was gone, which is the highest compliment I can give anyone."
+"Five minutes. Then questions. About eighty people, half of them on video." She paused. "You found the two domains. You wrote the warning email I approved on Friday; it was the clearest one we've ever sent. And you ran the stand-up while Marta was away without anyone noticing she was gone, which is the highest compliment I can give anyone."
 
 He opened his mouth. Then he remembered Fraser: *Make it easy for them to say yes to something small.* And Marta: *Nobody leaves confused.* And Hira, at the front of a hall in Peshawar, looking up from the paper.
 
@@ -237,6 +237,6 @@ This week, your English left the page and walked into the meeting room. You lear
 - **Lunch-and-learn:** an informal training session at lunchtime, often with free food.
 - **The Mersey:** the river that runs through Liverpool.
 - **Tan:** darker skin from being in the sun.
-- **Dried figs:** a sweet fruit, dried; common in Croatia and the Mediterranean.
+- **Krówki:** soft Polish fudge sweets; the name means "little cows".
 - **Wapda:** the Water and Power Development Authority, Pakistan's public body for water and power. (Electricity bills in parts of Pakistan come from local companies; scammers often pretend to be these.)
 - **Compliment:** something nice that someone says about you.

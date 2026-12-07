@@ -40,7 +40,7 @@ Marta didn't use her red pen. She took a blank sheet of paper and drew a line do
 
 "Left side," she said. "Everything you've done at Northstar since January. Right side: what happened **because** you did it. Numbers if you have them."
 
-He wrote for ten minutes. *Wrote phishing section of Q2 board report* → *Board approved £9,500 for MFA.* *Ran daily stand-up for two weeks* → *13 minutes average; no missed actions.* *Gave all-staff phishing talk* → *Reports rose from 1 to 7 on the same afternoon; one real phishing email caught.* *Questioned pen-test rating* → *Critical corrected to High, with evidence; fixed in 40 minutes.*
+He wrote for ten minutes. *Wrote phishing section of Q2 board report* → *Board approved £9,500 for MFA.* *Ran daily stand-up while Marta was on leave* → *13 minutes average; no missed actions.* *Gave all-staff phishing talk* → *Reports rose from 1 to 7 on the same afternoon; one real phishing email caught.* *Questioned pen-test rating* → *Critical corrected to High, with evidence; fixed in 40 minutes.*
 
 He looked at the right side of the page. He hadn't known it was there.
 

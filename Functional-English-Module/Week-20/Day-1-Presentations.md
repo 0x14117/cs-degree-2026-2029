@@ -8,7 +8,7 @@
 
 ## Yesterday, today, tomorrow
 
-- **Last week:** meetings. You learned to hear fast, reduced speech and many accents, to check actions (*So, just to check...*), to give short stand-ups, to disagree with ideas rather than people, to read British indirectness, and to let your voice **fall** when you're sure. Bilal chaired the stand-up for two weeks, and Priya asked him to give a five-minute talk on phishing to the whole company.
+- **Last week:** meetings. You learned to hear fast, reduced speech and many accents, to check actions (*So, just to check...*), to give short stand-ups, to disagree with ideas rather than people, to read British indirectness, and to let your voice **fall** when you're sure. Bilal chaired the stand-up while Marta was away, and Priya asked him to give a five-minute talk on phishing to the whole company.
 - **Today:** **presentations**: knowing your audience and your goal, a clear **structure**, **signposting** language that guides listeners, **slides** that support you instead of replacing you, **delivery**, and how to manage **nerves**.
 - **Tomorrow:** **explaining technical things to people who aren't technical**: analogies, plain words, the *so what?*, and handling questions.
 

@@ -14,9 +14,9 @@
 
 ## Our story: The chair (English, Chapter 93)
 
-On Thursday morning, Marta was on a beach in Croatia, and Bilal was standing at the front of the SOC with a piece of paper in his hand.
+On Thursday morning, Marta was somewhere in the Tatra mountains, and Bilal was standing at the front of the SOC with a piece of paper in his hand.
 
-"You're running the stand-up while I'm away," she'd said on Tuesday, as she packed her bag. "Two weeks."
+"Fraser runs the stand-up the first week. You run it the second," she'd said, the day before she left, as she packed her bag.
 
 "Me? Kev's been here six years."
 
@@ -245,9 +245,9 @@ Kev thought about this. "Eleven words."
 
 In the afternoon, Bilal sent Marta a short message, because she'd told him not to, and he knew she'd want one.
 
-> *Stand-up done. 13 minutes. Nobody confused (I think). Kev found something good. Enjoy the sea. B.*
+> *Stand-up done. 13 minutes. Nobody confused (I think). Kev found something good. Enjoy the mountains. B.*
 
-Her reply came an hour later: a photograph of the Adriatic, very blue, and two words.
+Her reply came an hour later: a photograph of a mountain lake, very blue, and two words.
 
 > *Told you.*
 
@@ -269,4 +269,4 @@ Today you practised the spoken English of a working team: the short stand-up, li
 - **UPS (uninterruptible power supply):** a battery unit that keeps equipment running for a short time if the electricity fails.
 - **Defensive:** reacting as if you're being attacked, even when someone is only disagreeing.
 - **Sound:** (Liverpool and northern English slang) *OK, good, fine.*
-- **Adriatic:** the sea between Italy and Croatia.
+- **Tatra mountains:** mountains on the border of Poland and Slovakia.
