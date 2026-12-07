@@ -14,7 +14,7 @@ Lecture notes and practical labs for my BSc (Hons) Cyber Security degree at Live
 | Course | Title | Lectures | Labs |
 | --- | --- | --- | --- |
 | Python | [Python Mastery](Python-Module/) (beginner to professional, self-paced) | 3 | 3 |
-| English | [Functional English for Cyber Security](Functional-English-Module/) (weak to almost excellent, 24 weeks) | 18 weeks of 24 | 18 weeks of 24 |
+| English | [Functional English for Cyber Security](Functional-English-Module/) (weak to almost excellent, 24 weeks) | 19 weeks of 24 | 19 weeks of 24 |
 
 ## Folder layout
 
