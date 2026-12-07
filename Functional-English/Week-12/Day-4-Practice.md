@@ -133,7 +133,7 @@ Hira giggled again. But this time, Bilal noticed, she wrote it down.
 (b) *The new policy covers: passwords; how to work from home; use of USB; reporting incidents.*
 (c) *To report phishing: click the button; the SOC will check it; don't forward it to anyone.*
 
-**C13 🟡** Split this sentence (52 words) into **three** or **four** clear sentences. Keep every fact.
+**C13 🟡** Split this sentence (50 words) into **three** or **four** clear sentences. Keep every fact.
 > *The firewall upgrade, which was originally planned for March but had to be postponed because the new hardware was delivered late, will now take place on Saturday 2 May between 22:00 and 02:00, during which time the VPN and all external websites will be unavailable, so staff should plan accordingly.*
 
 **C14 🟠** **Old → new.** Rewrite the **second** sentence in each pair so that it starts with information from the first.
