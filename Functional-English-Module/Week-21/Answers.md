@@ -103,7 +103,7 @@ Use the table in the task. The most common problems: a situation longer than the
 
 **A3.** (a) *I have three years' experience in IT support.* (b) *Monitored alerts...* (an action verb) / *Responsible for monitoring alerts.* (correct, but weak) (c) *I have worked at Northstar since January 2026.* (d) *Good command of Python and Linux.* / better: *Python and Linux (used daily in a home lab).* (e) These are **clichés**: everyone writes them, and they can't be proved. **Show** them instead with achievements and projects.
 
-**A4.** Model (54 words):
+**A4.** Model (51 words):
 > *Final-year BSc Computer Science student at the University of Buner, with a home lab running a firewall and a SIEM, and a year of volunteer IT support at a local school. Interested in detection and incident response. Looking for a graduate SOC analyst role where I can develop my investigation skills.*
 
 **A5.** Examples:
@@ -119,7 +119,7 @@ Use the table in the task. The most common problems: a situation longer than the
 
 **B8.** **c, d, e, a, b**
 
-**B9.** Model (82 words):
+**B9.** Model (76 words):
 > *You're looking for someone who can communicate clearly with non-technical staff. As a volunteer IT supporter at a school, I noticed that teachers kept clicking fake "password expiry" emails. I made a one-page guide with screenshots and gave a ten-minute talk at a staff meeting. In the following term, teachers reported 14 suspicious emails, compared with none before, and no accounts were compromised. I'd bring the same practical approach to supporting your clinical and office staff.*
 
 **B10.** (a) **A**: *I believe I'd be a strong fit for this role because...* (b) **H**: *Although I'm early in my career, I've already...* (and then evidence) (c) **A**: *I'm confident I could make a real contribution to your team.* (d) **H**: *As a student, I bring recent training and practical experience from...*
