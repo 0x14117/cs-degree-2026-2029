@@ -1,5 +1,6 @@
-kokoro-onnx>=0.4
+kokoro-onnx>=0.4      # free offline voices
 soundfile>=0.12
-# optional voices
-piper-tts>=1.3
-edge-tts>=7.0
+numpy
+playwright>=1.40      # draws each slide step (run: playwright install chromium)
+manim>=0.18           # animations
+edge-tts>=7.0         # optional: Microsoft voices (Pakistani/Indian English, Urdu), needs internet

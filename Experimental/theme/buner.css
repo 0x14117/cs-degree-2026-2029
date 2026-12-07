@@ -88,3 +88,32 @@ section.think h2 { color: #3b6fb6; }
 
 .small { font-size: 24px; color: #6b7280; }
 .big { font-size: 48px; font-weight: bold; }
+
+/* Photo slides: full picture behind, text on a dark glass panel */
+section.photo {
+  color: #fdf6e3;
+  justify-content: flex-start;
+  padding-top: 48px;
+  border-bottom: 14px solid #1f2a37;
+}
+section.photo .panel {
+  background: rgba(20, 22, 28, 0.72);
+  border-left: 10px solid #e0a43a;
+  padding: 22px 30px;
+  border-radius: 10px;
+  max-width: 900px;
+  font-size: 32px;
+}
+section.photo .panel h2 { color: #f5c46b; margin: 0 0 8px; font-size: 42px; }
+section.photo strong { color: #f5c46b; }
+
+/* Split slides: picture on one side (Marp ![bg right:45%]) */
+section.split { font-size: 32px; }
+
+/* Lines that appear one by one */
+section ul, section ol { margin-top: 8px; }
+section li { margin: 8px 0; }
+
+/* keep space for subtitles at the bottom */
+section { padding-bottom: 96px; }
+section.lead, section.photo { padding-bottom: 70px; }
