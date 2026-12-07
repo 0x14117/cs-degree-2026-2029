@@ -3,3 +3,4 @@ models/
 # Rendered animation cache and temp render file
 animations/_cache/
 lectures/*/_render.html
+__pycache__/
