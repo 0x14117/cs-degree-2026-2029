@@ -105,7 +105,7 @@ There was a short silence on the line.
 (d) *___ was a phishing attack last week.*
 (e) *___ is late. Let's finish tomorrow.*
 
-**A5 🟡** Correct all the capital letters. (There are **ten** mistakes.)
+**A5 🟡** Correct all the capital letters. (There are **thirteen** mistakes: some words need a capital, and two words have a capital they should not have.)
 *yesterday i installed wireshark and nmap on my Kali Laptop. on monday, kev showed me how to use cyberchef. my Lecturer at ljmu uses github.*
 
 ---
