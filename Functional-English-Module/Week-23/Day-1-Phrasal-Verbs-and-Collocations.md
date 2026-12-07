@@ -373,7 +373,7 @@ He went through his report, wave by wave. There were thirty-four waves. By midni
 
 The last wave was in his conclusion: *We have taken several actions to make the system more strong.*
 
-He looked at it for a long time. *More strong*. He knew the rule: *stronger*. He'd known it since Week 7. He'd simply stopped hearing it.
+He looked at it for a long time. *More strong*. He knew the rule: *stronger*. He'd known it since school in Mardan. He'd simply stopped hearing it.
 
 He changed it. Then he changed it again: *We have taken several steps to strengthen our controls.* Then he checked *take steps* in the dictionary, found it, and added it to the notebook with a small tick.
 
