@@ -149,7 +149,7 @@ Write it in reported speech, using **dates** where possible.
 (a) *The attacker ______ known the password before 02:14: the first login attempt succeeded.*
 (b) *The 2.1 GB ______ contained Finance files: we can see the traffic, but not its content.*
 (c) *Diane's click ______ caused the incident: the link was blocked and nothing was downloaded.*
-(d) *The attacker ______ been inside the network for at least 36 hours: the first login was on Thursday at 02:14, and the encryption started on Friday afternoon.*
+(d) *The attacker ______ had the password for more than a day before the encryption began: the first login was on Thursday at 02:14, and the encryption started on Friday afternoon.*
 (e) *The Liverpool systems ______ been affected: there's no sign of any access from the VPN session to Liverpool.* (Be careful: is "no sign" the same as "impossible"?)
 
 **C12 🟡** Choose the best option and explain the difference in one sentence.
