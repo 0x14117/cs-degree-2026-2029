@@ -47,7 +47,7 @@ Marta walked up to him with a yellow sticky note. She stuck it on his laptop.
 
 "Why is *informations* wrong? It's information, and there's a lot of it. So it's plural."
 
-Marta smiled, a strange, private smile. "Ask me that again on Friday. I'll tell you a secret."
+Marta smiled, a strange, private smile. "Ask me that again next Monday. I'll tell you a secret."
 
 > **Big question for you:** Marta says that when the big things are right (the ideas, the structure, the confidence), people start to notice the small things. Is that fair? Should people judge your English by your small mistakes, if they understand you perfectly? And whether it's fair or not, what should **you** do about it?
 
@@ -314,7 +314,7 @@ Thirty-one of them were **[U]**. *Information. Data. Software. Malware. Advice. 
 
 He laughed, and wrote it on his "My mistakes" page, with a note: *Ten years. Fixed today.*
 
-Then he looked at Marta's sticky note again. *Ask me again on Friday. I'll tell you a secret.*
+Then he remembered what Marta had said. *Ask me that again next Monday. I'll tell you a secret.*
 
 What secret could Marta have about **informations**?
 
