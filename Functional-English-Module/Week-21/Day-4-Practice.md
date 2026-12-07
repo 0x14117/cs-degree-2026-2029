@@ -16,7 +16,7 @@
 
 On Sunday, the lesson was about Hira.
 
-"There's a scholarship," said Ayesha, before Bilal had even said hello. "For a college in Peshawar. A really good one. For girls who are good at English and science. Hira's been shortlisted." She pushed Hira gently towards the camera. "There's an interview. In English. On Thursday."
+"There's a scholarship," said Ayesha, before Bilal had even said hello. "For a school in Peshawar, from class nine. A really good one. For girls who are good at English and science. Hira's been shortlisted." She pushed Hira gently towards the camera. "There's an interview. In English. On Thursday."
 
 Hira looked at the screen as if it were an examiner. "My uncle says I should say my father's name first. And my village. And that I'm from a respectable family."
 
@@ -24,7 +24,7 @@ Bilal smiled. He thought about his old CV, with the photograph in the corner and
 
 "Maybe in some interviews," he said carefully. "But think about the two questions. Who's interviewing you?"
 
-"Teachers from the college. And a woman from the scholarship trust."
+"Teachers from the school. And a woman from the scholarship trust."
 
 "And what do you want them to think when you leave?"
 
@@ -32,7 +32,7 @@ Hira thought. "That I'll work hard. That I'm good at science. That I'll... use i
 
 "Then tell them that. Not with adjectives. With stories." He held up four fingers. "Situation. Task. Action. Result."
 
-They worked on it for an hour. Hira's first answer to *Tell me about yourself* began with her grandfather. Her fourth began: *I'm in class nine at the Government Girls' High School in Mardan, and my favourite subjects are physics and English.*
+They worked on it for an hour. Hira's first answer to *Tell me about yourself* began with her grandfather. Her fourth began: *I'm in class eight at the Government Girls' High School in Mardan, and my favourite subjects are physics and English.*
 
 Then Bilal asked her a competency question: *Tell me about a time you noticed a problem and did something about it.*
 
@@ -129,8 +129,8 @@ Types: (1) competency (2) technical (3) motivation (4) self-awareness (5) scenar
 
 **C15 🟡** Put Hira's final *Tell me about yourself* in the best order (1 to 5), and say which part is **present**, **past** or **future**.
 (a) *In July, I noticed a security problem at school and helped to fix it, and in August, I gave a talk to a hundred younger pupils.*
-(b) *I'd like to study science at your college, because I want to become an engineer and help my community.*
-(c) *I'm in class nine at the Government Girls' High School in Mardan.*
+(b) *I'd like to study science at your school, because I want to become an engineer and help my community.*
+(c) *I'm in class eight at the Government Girls' High School in Mardan.*
 (d) *Last year, I won first prize in a district English essay competition.*
 (e) *My favourite subjects are physics and English.*
 
@@ -195,7 +195,7 @@ He lost B6(b). He'd written *Yours sincerely* after *Dear Sir or Madam*. Marta h
 
 On Thursday morning, at eight o'clock his time and noon in Mardan, his phone buzzed. A voice note from Ayesha.
 
-"*Bhai! Hira's interview finished! They asked* Tell me about yourself *and she started with class nine! And they asked about a problem she solved and she said the password story and she said* my part was *and the woman from the trust wrote something down and smiled!*" A pause. Then, quieter, Hira's voice in the background: "*Tell him I didn't say my father's name.*" And Ayesha: "*She didn't say her father's name. But then at the end they asked about her family and she said her father drives a rickshaw and he's very proud of her, and the woman smiled again.*"
+"*Bhai! Hira's interview finished! They asked* Tell me about yourself *and she started with class eight! And they asked about a problem she solved and she said the password story and she said* my part was *and the woman from the trust wrote something down and smiled!*" A pause. Then, quieter, Hira's voice in the background: "*Tell him I didn't say my father's name.*" And Ayesha: "*She didn't say her father's name. But then at the end they asked about her family and she said her father drives a rickshaw and he's very proud of her, and the woman smiled again.*"
 
 Bilal listened to it twice.
 
