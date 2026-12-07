@@ -8,7 +8,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **A1.** One step back: *is → was; is doing → was doing; have done → had done; will → would; can't → couldn't; may → might*. Pronouns: *I → he/she*.
 
-**A2.** *Yesterday* (from Monday) = Sunday 18 October. *Today* = Monday 19 October. *Tomorrow* = Tuesday 20 October. *Here* → *there* or *in the office*. *I'm checking* → *she was checking*; *I'll* → *she would*.
+**A2.** *Yesterday* (from Saturday) = Friday 16 October. *Today* = Saturday 17 October. *Tomorrow* = Sunday 18 October. *Here* → *there* or *in the office*. *I'm writing* → *he was writing*; *I'll* → *he would*.
 
 **A3.** *asked when / whether / who / why* + **statement word order**. No *did*, no question mark. *When did it start?* → *when it had started*.
 

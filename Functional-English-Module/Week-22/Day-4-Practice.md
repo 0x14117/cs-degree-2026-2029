@@ -96,8 +96,8 @@ Zainab looked up.
 **A1 🟢** Report each sentence. The reporting verb is *said* (past), and you're writing a week later.
 (a) Owen: *"The server is still encrypting."* (b) Kev: *"I've disabled the account."* (c) Fraser: *"The restore will finish on Sunday."* (d) Diane: *"I can't open any files."* (e) The engineer: *"We may need a new password policy."*
 
-**A2 🟢** Replace the underlined words. Diane spoke on **Monday 19 October**; you're writing the statement on **Friday 23 October**.
-> *Diane: "I noticed it __yesterday__ afternoon, __here__ in the office. I'm checking the other folders __today__, and I'll call you __tomorrow__."*
+**A2 🟢** Replace the underlined words. The help desk analyst spoke on **Saturday 17 October**; you're writing the statement on **Friday 23 October**.
+> *Help desk analyst: "I took the call __yesterday__ afternoon, __here__ in the office. I'm writing up the ticket __today__, and I'll send it to you __tomorrow__."*
 Write it in reported speech, using **dates** where possible.
 
 **A3 🟡** Report these questions. Begin *I asked...* or *Priya asked...*
