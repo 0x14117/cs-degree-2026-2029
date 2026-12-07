@@ -167,7 +167,7 @@ The words that point to "now" and "here" change when you report later, somewhere
 > ❌ *I asked her when did she notice it?*
 > ✅ *I asked her when she had noticed it.*
 
-This is the same rule as **indirect questions** (Week 13: *Could you tell me where the server is?*). It's one of the most common mistakes for Urdu and Pashto speakers, because the question word stays in place and the word order doesn't change in those languages.
+This is the same rule as **indirect questions** (Week 2: *Could you tell me where the server is?*). It's one of the most common mistakes for Urdu and Pashto speakers, because the question word stays in place and the word order doesn't change in those languages.
 
 **Whether** is more formal than **if**, and it's clearer in writing (*if* can also mean a condition). Use *whether* in statements and reports.
 
@@ -309,9 +309,9 @@ The facts are the same. The first versions **judge** the person. A blameless rev
 
 - **Week 5:** the present perfect and past simple: the tenses that move back.
 - **Week 6:** the future (*will → would*).
-- **Week 7:** past continuous and past perfect: the tenses you report into.
+- **Week 4:** past simple and past continuous: the tenses you report into (and timelines).
 - **Week 11:** the passive and honest grammar: *Mistakes were made*.
-- **Week 13:** indirect questions: the same word order.
+- **Week 2:** indirect questions: the same word order. **Week 13:** polite questions in emails.
 - **Week 15:** reporting what sources say: *Visser and de Wit (2025) suggest that...*
 - **Week 19:** clarifying and checking: the witness interview.
 - **Tomorrow:** the third conditional and blameless language.
