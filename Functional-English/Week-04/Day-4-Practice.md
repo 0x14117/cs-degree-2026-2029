@@ -166,7 +166,7 @@ Bilal thought about it. "Almost perfect. *I **was doing** my homework*: perfect.
 
 > *4.05pm helpdesk get call from Ravi (IT), says can't login to server (helpdesk ticket) / 4.12pm SOC check logs, see 50 failed logins from 203.0.113.9 since 3.50 (SIEM) / 4.15 Kev block IP (firewall log) / 4.20 Ravi login ok (Ravi, by phone) / 4.30 Kev write ticket (SOC notes)*
 
-**D19 🔴** This timeline has **eight** problems (tenses, irregular verbs, unclear times, guesses as facts, blame). Rewrite it correctly. Assume all times are UK time, on the same day, and all are p.m.
+**D19 🔴** This timeline has **at least eight** problems (tenses, irregular verbs, unclear times, guesses as facts, blame). Rewrite it correctly. Assume all times are UK time, on the same day, and all are p.m.
 
 > | Time | Event |
 > |---|---|
@@ -227,7 +227,7 @@ That night, Bilal did Marta's 20 questions. **18 out of 20.**
 
 He lost one mark on B10. He chose *read* as a verb that doesn't change, which was true in **writing**, but Marta's answer key had a note in red: *Same spelling, but **different sound**! read (reed) → read (red). Choose verbs that are really the same.* He'd known that. He'd **taught** it, on Day 1. He laughed at himself, and moved on.
 
-He lost the other mark on D19. He found seven problems, not eight. He'd missed *the user clicked it*: clicked **what**? The email? The link in it? A timeline must be exact.
+He lost the other mark on D19. He found seven problems, not eight or more. He'd missed *the user clicked it*: clicked **what**? The email? The link in it? A timeline must be exact.
 
 Before he went to sleep, he sent a message to Ayesha:
 
