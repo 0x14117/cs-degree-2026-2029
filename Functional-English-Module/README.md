@@ -97,7 +97,7 @@ Every week folder has **7 files**: `Day-1`, `Day-2`, `Day-3-Workshop`, `Day-4-Pr
 | 20 | [Presentations; explaining tech to non-technical people](Week-20/) | A 5-minute talk on phishing | **Ready** |
 | 21 | [CV, cover letter, LinkedIn and interviews](Week-21/) | Mock interview | **Ready** |
 | 22 | [Reported speech, third conditional and the post-incident review](Week-22/) | Write a blameless post-incident review | **Ready** |
-| 23 | [Sounding natural: phrasal verbs, collocations, tone and precision](Week-23/) | Edit to excellent | Coming |
+| 23 | [Sounding natural: phrasal verbs, collocations, tone and precision](Week-23/) | Edit to excellent | **Ready** |
 | 24 | [**Final week:** capstone report and briefing, final exam](Week-24/) | The board briefing | Coming |
 
 The full plan, day by day, is in [COURSE_ROADMAP.md](COURSE_ROADMAP.md). Your marks go in [PROGRESS.md](PROGRESS.md).
