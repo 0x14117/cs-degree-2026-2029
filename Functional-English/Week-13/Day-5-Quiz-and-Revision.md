@@ -192,7 +192,7 @@ That evening, Bilal told Marta about Dr Okafor in the kitchen, over the usual yo
 
 "Next year. If I'm good enough."
 
-"Bilal." She put the spoon down. "Three months ago, you wrote *Myself Bilal Khan* and *Kindly let me know if any query*. Today, a lecturer asked you who taught you to write." She looked at him seriously. "*If I'm good enough* is a second conditional in disguise. Try the first."
+"Bilal." She put the spoon down. "Four months ago, you wrote *Myself Bilal Khan* and *Kindly let me know if any query*. Today, a lecturer asked you who taught you to write." She looked at him seriously. "*If I'm good enough* is a second conditional in disguise. Try the first."
 
 He thought about it.
 
