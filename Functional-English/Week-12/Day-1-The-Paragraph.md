@@ -42,7 +42,7 @@ He counted. The button. StaffHub. TimeTrack and the WAF. Brightfield. Rule 214. 
 
 He rewrote it that evening. Three paragraphs. Three first sentences.
 
-> *Staff reported 214 suspicious emails in April, five times more than in March, after the new Report Phishing button went live.*
+> *Staff reported 211 suspicious emails in April, almost five times more than in March, after the new Report Phishing button went live.*
 >
 > *We found and fixed three weaknesses in our own systems this month, before any attacker used them.*
 >
@@ -143,7 +143,7 @@ After the topic sentence, the other sentences **support** it. They answer the re
 
 | Kind | Answers | Example (for *The button has made staff five times more likely to report suspicious emails*) |
 |---|---|---|
-| **Evidence** (facts, numbers) | *How do you know?* | *Staff reported 214 emails in April, compared with 43 in March.* |
+| **Evidence** (facts, numbers) | *How do you know?* | *Staff reported 211 emails in April, compared with 43 in March.* |
 | **Explanation** | *Why?* | *The button takes one click, and staff no longer have to forward emails or decide who to send them to.* |
 | **Example** | *Like what?* | *On the first day, the Head of Finance reported a fake gift-card request that appeared to come from his manager.* |
 | **Detail** | *What exactly?* | *Twenty-eight of the first 31 reports were real phishing or spam.* |
@@ -163,7 +163,7 @@ Choose **one** order and keep it:
 
 Read the topic sentence. Then read each supporting sentence and ask: ***Does this support the topic sentence?*** If not, it belongs in **another** paragraph, or nowhere.
 
-> *¹Staff reported five times more suspicious emails in April after the new button went live. ²They reported 214 emails, compared with 43 in March. ³The button takes one click. ⁴~~The WAF in front of TimeTrack was also switched to blocking mode this month.~~ ⁵Most reports were real phishing or spam.*
+> *¹Staff reported five times more suspicious emails in April after the new button went live. ²They reported 211 emails, compared with 43 in March. ³The button takes one click. ⁴~~The WAF in front of TimeTrack was also switched to blocking mode this month.~~ ⁵Most reports were real phishing or spam.*
 
 Sentence 4 is true and important, but it's about a **different idea**. Move it to the paragraph about fixing weaknesses.
 
