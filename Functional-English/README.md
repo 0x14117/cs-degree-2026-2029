@@ -66,7 +66,7 @@ Every week folder has **7 files**: `Day-1`, `Day-2`, `Day-3-Workshop`, `Day-4-Pr
 | Week | Topic | Workshop | Status |
 |---|---|---|---|
 | 1 | [How to learn English as an adult; words, the dictionary and tech pronunciation](Week-01/) | Introduce yourself (written and recorded) | **Ready** |
-| 2 | [The sentence; questions and negatives](Week-02/) | Describe your computer setup | Coming |
+| 2 | [The sentence; questions and negatives](Week-02/) | Describe your computer setup | **Ready** |
 | 3 | [Present simple and present continuous: how systems work, what is happening now](Week-03/) | Explain your home network | Coming |
 | 4 | [Past simple and past continuous: telling what happened](Week-04/) | Write an incident timeline | Coming |
 | 5 | [Present perfect: results, status and progress](Week-05/) | Send a status update | Coming |
