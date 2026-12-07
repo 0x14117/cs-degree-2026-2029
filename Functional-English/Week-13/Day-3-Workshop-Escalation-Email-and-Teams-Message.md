@@ -246,9 +246,9 @@ By the afternoon, all six supplier accounts were under review. Priya had sent on
 
 Marta forwarded it to Bilal with no comment except a small yellow sticky-note emoji.
 
-That evening, he found an old email in his Sent folder. It was his first escalation, from February: the one about Nadia and the 15-minute rule. He read it, and then he read today's. The facts were similar. The English wasn't.
+That evening, he found an old email in his Sent folder. It was his first escalation ever, from his second week, in January. He read it, and then he read today's. The facts were similar. The English wasn't.
 
-His February self had written: *Kindly note that the alert is of serious nature and may please be looked into at the earliest.*
+His January self had written: *Kindly note that the alert is of serious nature and may please be looked into at the earliest.*
 
 His May self had written: *We suspect that someone other than the supplier used this account last night. I've disabled it. I need your decision on two things by 10:30.*
 
