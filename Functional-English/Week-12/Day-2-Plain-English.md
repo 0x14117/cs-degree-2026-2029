@@ -28,7 +28,7 @@ Priya forwarded it to Marta and Bilal.
 
 Marta read the paragraph aloud, slowly, in a deep, serious voice, like a judge. Then she put it down.
 
-"One sentence," she said. "Ninety words. *Incumbent. Utilised. Aforementioned. Detriment. Security posture.*" She looked at Bilal. "What does it say?"
+"One sentence," she said. "Eighty-seven words. *Incumbent. Utilised. Aforementioned. Detriment. Security posture.*" She looked at Bilal. "What does it say?"
 
 Bilal read it again. Then a third time, chunking it the way he'd learned in Week 9: *It is incumbent upon all users... to ensure that... resources are utilised solely for... business... and that... personal use... shall be kept to a minimum and shall not... give rise to any detriment.*
 
@@ -46,11 +46,11 @@ Marta wrote again:
 
 > *Use Northstar's laptops, phones, email and network for work. You can use them for personal things too, as long as you keep it short and it doesn't harm our work, our reputation or our security.*
 
-"Thirty-six words," she said. "Same rules. Nothing missing. And Graham will understand it the first time." She sat back. "That's plain English. It isn't simple English. It isn't childish English. It's English that respects the reader's time."
+"Thirty-five words," she said. "Same rules. Nothing missing. And Graham will understand it the first time." She sat back. "That's plain English. It isn't simple English. It isn't childish English. It's English that respects the reader's time."
 
 "Why did they write it like that, then? The first one?"
 
-Marta thought about it. "Some people think long words make rules sound serious. Some think a lawyer must have written it, so they're afraid to change it. And some people think that if a text is hard to read, it must be important." She tapped the ninety words. "But a rule nobody understands isn't serious. It's just ignored."
+Marta thought about it. "Some people think long words make rules sound serious. Some think a lawyer must have written it, so they're afraid to change it. And some people think that if a text is hard to read, it must be important." She tapped the long paragraph. "But a rule nobody understands isn't serious. It's just ignored."
 
 > **Big question for you:** Marta says some people think hard writing must be important. Where did you learn that idea, if you did? At school, were you ever praised for using difficult words? Is it possible to sound intelligent and be easy to understand at the same time?
 
@@ -235,7 +235,7 @@ For every technical word, ask: ***Does my reader use this word themselves?***
 
 ### Sentence length
 
-Aim for an **average** of **15 to 20 words** per sentence. Some sentences can be longer, if they're clear, but split any sentence over about **25 words** if you can. The policy sentence in the story was **90**.
+Aim for an **average** of **15 to 20 words** per sentence. Some sentences can be longer, if they're clear, but split any sentence over about **25 words** if you can. The policy sentence in the story was **87**.
 
 ### Lists
 
