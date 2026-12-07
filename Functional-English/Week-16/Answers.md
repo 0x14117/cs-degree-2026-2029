@@ -187,8 +187,8 @@ Mark your answers in a different colour. When an answer is wrong, read the **rea
 
 ### Section C2: Rewrite a paragraph (6 marks)
 
-Example (39 words):
-> *From Monday 22 June 2026, all staff must use the new password manager that IT has bought for us. Please install it before that date. If you have any questions about it, call the service desk on extension 4444.*
+Example (40 words):
+> *From Monday 22 June 2026, all staff must use the new password manager that IT has bought for us. Please install it before that date. If you have any questions about it, please call the service desk on extension 4444.*
 
 Marking: **1** the instruction first (*must use... from 22 June*); **1** every fact kept (new, from IT, all staff, compulsory, date, install before, service desk, 4444); **1** plain words (no *hereby, utilisation, procured, aforementioned, undertaken*); **1** active voice, speaking to the reader (*you / please*); **1** short sentences (none over 25 words); **1** 40 to 70 words and correct grammar.
 
