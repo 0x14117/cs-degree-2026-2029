@@ -32,7 +32,7 @@ Hira said, "Mine is a secret."
 
 Bilal laughed, and then he looked at Ayesha's question for a long time, without speaking. He knew exactly what Marta would do with it. Two wavy lines: one under *Respected Madam, kindly*, one under *what is your daily routine*. He could hear her: *correct, but translated.* And he could hear Dr Okafor, in the café: *Pakistani English is a real English.*
 
-"Lala?" said Ayesha. "Is it wrong?"
+"Bhai?" said Ayesha. "Is it wrong?"
 
 "No," said Bilal slowly. "It isn't wrong. Can I tell you two things about it, and then you choose?"
 
@@ -271,7 +271,7 @@ Twenty exercises on the English that sounds natural: phrasal verbs in the right 
 ## Notes (hard words explained)
 
 No new grammar words today. From the story and the exercises:
-- ***Lala:*** (Pashto) *older brother*; a warm way to speak to an older brother.
+- ***Bhai:*** (Urdu) *brother*; what Ayesha and her friends call Bilal.
 - ***Classified:*** officially secret (here used as a joke).
 - ***Register:*** the level of formality of language (formal, neutral, informal).
 - ***Phase out:*** to stop using something gradually, over a period of time.
