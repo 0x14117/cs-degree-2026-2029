@@ -14,7 +14,7 @@
 
 ## Our story: Critical (English, Chapter 82)
 
-On Thursday morning, the external penetration test report arrived from **Calderbrook Security**, the company Northstar had hired to test the new customer portal. Thirty-one pages. Priya forwarded it to the SOC and to Dan's team at 08:40, with one line: *Please review. Board pack closes Monday.*
+On Thursday morning, the external penetration test report arrived from **Calderbrook Security**, the company Northstar had hired to test the new customer portal. Thirty-one pages. Priya forwarded it to the SOC and to Dan's team at 08:40, with one line: *Please review. Board pack closes next Wednesday.*
 
 At 08:55, Dan arrived at the SOC, holding his laptop open in front of him like a tray, and put it down on Bilal's desk.
 
@@ -49,7 +49,7 @@ Marta, who had been listening from the next desk, rolled her chair over. "Write 
 
 Bilal wrote the email in fifteen minutes. Marta changed two words. It said:
 
-> *Thank you for the report. Before it goes to our board on Monday, could you help us understand CPT-01? The evidence on page 14 shows access to contact details (names, job titles, emails, phone numbers) through the contacts endpoint, and page 15 shows that the orders, invoices and documents endpoints returned 403. Could you confirm whether any data other than contact details was accessible? If not, could the title and impact be updated to reflect this, and could you confirm whether the Critical rating still applies on your scale?*
+> *Thank you for the report. Before it goes to our board, could you help us understand CPT-01? The evidence on page 14 shows access to contact details (names, job titles, emails, phone numbers) through the contacts endpoint, and page 15 shows that the orders, invoices and documents endpoints returned 403. Could you confirm whether any data other than contact details was accessible? If not, could the title and impact be updated to reflect this, and could you confirm whether the Critical rating still applies on your scale?*
 
 Calderbrook replied at 14:10. The tester, who was called Tom, apologised. He'd written the title before he'd finished testing the other endpoints, and hadn't gone back to change it.
 
