@@ -169,7 +169,11 @@ Bilal laughed. *You've been. You've become.* Both perfect.
 
 **D17 🟡** Correct the mistakes in this status update. There are **six**.
 
-> *Summary: the migration is going well. Done: We have moved 40 of 50 servers last week. We tested all of them since Monday. In progress: We are moving the last 10 servers. Not done yet: We didn't update the documentation yet. Next: We will finish until Friday.*
+> *Summary: The migration is going well, we will finish it until Friday.*
+> *Done: We have moved 40 from 50 servers last week. We tested all of them since Monday.*
+> *In progress: We are moving the last 10 servers.*
+> *Not done yet: We didn't update the documentation yet.*
+> *Next: Final checks with IT on Thursday.*
 
 **D18 🟠** Turn these notes into a **"Done"** section (4 bullet points), using the present perfect, and correct numbers (*of*, not *from*).
 *- patch 380 from 400 laptops - train 3 teams - write the how-to guide - fix the problem with the Mac laptops*
