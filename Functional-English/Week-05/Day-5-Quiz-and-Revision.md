@@ -116,7 +116,7 @@ You should have **about 125** words now. Review the dotted ones first.
 (a) *We ____ (warn) all the suppliers. They know now.*
 (b) *Hannah ____ (call) us on Monday morning.*
 (c) *How long ____ you ____ (know) Marta?*
-(d) *I ____ (never / be) to a football match before Saturday.*
+(d) *My sister ____ (never / be) to a football match.*
 
 **12.** Answer the question in **two** sentences: the first in the present perfect (yes), the second in the past simple (an example with a time). (2 marks)
 *Have you ever written a report in English?*

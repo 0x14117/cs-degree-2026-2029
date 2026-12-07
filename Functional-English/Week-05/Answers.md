@@ -206,7 +206,7 @@ Notes: *released on Tuesday*, *started on Wednesday* and *patched... on Wednesda
 
 **10.** (a) *I've been in Liverpool for four months.* (b) *We **patched** the server last night.* (c) *She has **gone** home.* (d) *I've **already** finished.* (or *I haven't finished yet.*)
 
-**11.** (a) have warned (b) called (c) have / known (d) had never been (or *I'd never been*: past perfect; also accept *I've never been to a football match* if you remove *before Saturday*). The simplest correct answer: ***had never been***, because *before Saturday* is a finished point in the past. If you wrote *have never been*, give yourself ½.
+**11.** (a) have warned (result now) (b) called (finished time) (c) have / known (state verb, until now) (d) has never been (experience).
 
 **12.** For example: *Yes, I have. Last week, I wrote a status update for my manager in English.* (1 mark for each sentence.)
 
