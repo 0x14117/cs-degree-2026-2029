@@ -24,7 +24,7 @@ Bilal listened to it three times. On the third time, he noticed the last sentenc
 
 The second thing was an email from Priya, at 09:40, to the whole SOC.
 
-Ten days earlier, after Brightfield Facilities had sent its four-sentence statement (*Mistakes were made, and lessons have been learned*), Priya had asked Bilal for help with a reply. He'd written four questions. Just four, one per line, with nothing else:
+Eleven days earlier, after Brightfield Facilities had sent its four-sentence statement (*Mistakes were made, and lessons have been learned*), Priya had asked Bilal for help with a reply. He'd written four questions. Just four, one per line, with nothing else:
 
 > *1. Which system was accessed, and when?*
 > *2. Which Northstar information was on that system?*
@@ -205,7 +205,7 @@ At lunch, Marta found Bilal in the kitchen and put a yoghurt in front of him, wi
 
 "She's twelve."
 
-"That's why." Marta pointed her spoon at him. "When I was twelve, in Gdańsk, nobody told me to use the first conditional about my future. I used the second one for years. *If I spoke English, I would... If I lived abroad, I would...*" She ate a spoonful. "I switched at twenty-three. Late. It worked anyway. But I wonder sometimes how much earlier it could have worked, if somebody had told me what Ayesha's brother told her."
+"That's why." Marta pointed her spoon at him. "When I was twelve, in Kraków, nobody told me to use the first conditional about my future. I used the second one for years. *If I spoke English, I would... If I lived abroad, I would...*" She ate a spoonful. "I switched at twenty-three. Late. It worked anyway. But I wonder sometimes how much earlier it could have worked, if somebody had told me what Ayesha's brother told her."
 
 Bilal didn't know what to say, so he ate the yoghurt.
 
@@ -227,6 +227,6 @@ This week, you learned two pieces of grammar that do more than describe the worl
 
 ## Notes (hard words explained)
 
-- **Gdańsk:** a city on the north coast of Poland, where Marta grew up.
+- **Kraków:** a city in the south of Poland, where Marta grew up and went to school.
 - **Site contact:** the person at a client's building whom a supplier (like a cleaning company) calls about access, keys or problems.
 - **Interim:** temporary, until the real fix is ready. *An interim step* = something you do now, before the full solution.

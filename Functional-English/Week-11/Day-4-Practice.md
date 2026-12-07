@@ -38,7 +38,7 @@ Ayesha looked at him.
 
 "It **is** only a dream."
 
-"Is it?" He leaned closer to the camera. "In my office, there's a woman called Marta. She learned English at twenty-three, in a country where she didn't know anyone. Now she writes reports for the board. When she was twelve, if she'd written *If I lived in England, I would write reports in English*, it would have been a second conditional. It wasn't a dream. It was just the **future**, and she didn't know it yet."
+"Is it?" He leaned closer to the camera. "In my office, there's a woman called Marta. She came to England at twenty-three, and she didn't know anyone here. Now she writes reports for the board. When she was twelve, if she'd written *If I lived in England, I would write reports in English*, it would have been a second conditional. It wasn't a dream. It was just the **future**, and she didn't know it yet."
 
 Ayesha didn't say anything.
 
