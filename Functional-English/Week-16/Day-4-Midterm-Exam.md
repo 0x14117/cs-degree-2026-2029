@@ -94,7 +94,7 @@ Write the letter of the correct answer.
 
 **17.** Write a polite **"no"** in a Teams message to Dan (**under 40 words**). Dan asked you to turn off EDR on his laptop because it slows his builds. You can't: only Marta can approve exceptions. Include a reason and an alternative. (2)
 
-**18.** Correct this reference list. It has **four** mistakes. Write the corrected list. (2)
+**18.** Correct this reference list. It has **five** mistakes. You read the Talvik page on 4 June 2026. Write the corrected list. (2)
 > *1. Talvik (2026) Talvik Gateway: authentication bypass in management interface. Available at: https://talvik.example/advisories/tsa-2026-07*
 > *2. Hartley, Sarah (2021) \*People, not passwords: the human side of security\*. Manchester: Northgate Press.*
 
