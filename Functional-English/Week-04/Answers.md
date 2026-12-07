@@ -202,6 +202,9 @@ Problems: 12-hour clock; *receive*; *clicked it* (what?); blame (*because she is
 **12.** (a) *The user **didn't give** his password to the caller.* (b) ***Did** the user **give** his password to the caller?*
 
 **13.**
+
+| Time | Event | Source |
+|---|---|---|
 | 15:20 | The EDR blocked malware on FIN-LT-007. | EDR log |
 | 15:25 | Jess isolated the laptop. | EDR console |
 
