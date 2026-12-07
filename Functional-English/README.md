@@ -72,7 +72,7 @@ Every week folder has **7 files**: `Day-1`, `Day-2`, `Day-3-Workshop`, `Day-4-Pr
 | 5 | [Present perfect: results, status and progress](Week-05/) | Send a status update | **Ready** |
 | 6 | [The future and modal verbs: plans, risk and advice](Week-06/) | Write a risk note | **Ready** |
 | 7 | [Nouns, articles, prepositions and agreement](Week-07/) | Proofread a bad ticket | **Ready** |
-| 8 | [**Test week:** Part 1 midterm](Week-08/) | Practice midterm | Coming |
+| 8 | [**Test week:** Part 1 midterm](Week-08/) | Practice midterm | **Ready** |
 
 ### Part 2: Working English (Weeks 9 to 16)
 
