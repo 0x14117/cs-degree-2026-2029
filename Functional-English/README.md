@@ -91,7 +91,7 @@ Every week folder has **7 files**: `Day-1`, `Day-2`, `Day-3-Workshop`, `Day-4-Pr
 
 | Week | Topic | Workshop | Status |
 |---|---|---|---|
-| 17 | [The security report: executive summary and findings](Week-17/) | Write one complete finding | Coming |
+| 17 | [The security report: executive summary and findings](Week-17/) | Write one complete finding | **Ready** |
 | 18 | [Academic writing: essays, argument, hedging and references](Week-18/) | Short essay: should companies pay ransoms? | Coming |
 | 19 | [Listening and speaking in meetings](Week-19/) | Record a stand-up; meeting role-play | Coming |
 | 20 | [Presentations; explaining tech to non-technical people](Week-20/) | A 5-minute talk on phishing | Coming |
