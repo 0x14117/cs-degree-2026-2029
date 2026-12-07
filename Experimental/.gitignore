@@ -1,0 +1,6 @@
+# Voice model files are big (about 120 MB). Download them, do not commit them.
+models/
+# Rendered animation cache and temp render file
+animations/_cache/
+lectures/*/_render.html
+__pycache__/

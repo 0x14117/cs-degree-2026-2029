@@ -1,0 +1,119 @@
+/*
+ * @theme buner
+ * @auto-scaling true
+ *
+ * A calm, high-contrast theme for Sheryaz's lectures.
+ * Big text, few words, warm colours (hills, fire, sky).
+ */
+@import 'default';
+
+section {
+  width: 1280px;
+  height: 720px;
+  padding: 56px 72px;
+  font-family: 'Liberation Sans', 'Segoe UI', 'DejaVu Sans', Arial, sans-serif;
+  font-size: 34px;
+  line-height: 1.4;
+  color: #1f2a37;
+  background: #fbf7ef;
+  border-bottom: 14px solid #2f6f4f;
+}
+
+h1 { font-size: 58px; color: #2f6f4f; margin: 0 0 18px; }
+h2 { font-size: 46px; color: #2f6f4f; margin: 0 0 18px; }
+h3 { font-size: 36px; color: #b4532a; margin: 0 0 12px; }
+strong { color: #b4532a; }
+em { color: #2f6f4f; }
+
+section::after {            /* page number */
+  color: #6b7280;
+  font-size: 20px;
+}
+
+blockquote {
+  border-left: 10px solid #e0a43a;
+  background: #fff3d6;
+  padding: 18px 26px;
+  margin: 18px 0;
+  color: #1f2a37;
+  font-size: 32px;
+}
+
+table { font-size: 28px; border-collapse: collapse; margin: 8px auto; }
+th { background: #2f6f4f; color: #fff; }
+td, th { padding: 8px 18px; border: 1px solid #d6d3c8; }
+
+/* Title slide */
+section.lead {
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(160deg, #2f6f4f 0%, #1f4a35 100%);
+  color: #fdf6e3;
+  border-bottom: 14px solid #e0a43a;
+}
+section.lead h1, section.lead h2 { color: #fdf6e3; }
+section.lead strong { color: #f5c46b; }
+section.lead p { font-size: 30px; color: #e8efe9; }
+
+/* Story slides */
+section.story {
+  background: #20232b;
+  color: #f1ead8;
+  border-bottom: 14px solid #e0a43a;
+}
+section.story h2 { color: #f5c46b; }
+section.story strong { color: #f5c46b; }
+section.story blockquote { background: #2d313b; color: #f1ead8; }
+
+/* Pause and think slides */
+section.think {
+  background: #e9f1fb;
+  border-bottom: 14px solid #3b6fb6;
+}
+section.think h2 { color: #3b6fb6; }
+
+/* Input -> Process -> Output boxes */
+.flow { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 30px 0; }
+.box {
+  padding: 22px 28px; border-radius: 18px; text-align: center;
+  font-weight: bold; font-size: 34px; min-width: 210px;
+  color: #fff; box-shadow: 0 6px 0 rgba(0,0,0,0.15);
+}
+.box small { display: block; font-weight: normal; font-size: 22px; margin-top: 6px; }
+.in   { background: #3b6fb6; }
+.proc { background: #b4532a; }
+.out  { background: #2f6f4f; }
+.store{ background: #6b5b95; }
+.arrow { font-size: 54px; color: #6b7280; }
+
+.small { font-size: 24px; color: #6b7280; }
+.big { font-size: 48px; font-weight: bold; }
+
+/* Photo slides: full picture behind, text on a dark glass panel */
+section.photo {
+  color: #fdf6e3;
+  justify-content: flex-start;
+  padding-top: 48px;
+  border-bottom: 14px solid #1f2a37;
+}
+section.photo .panel {
+  background: rgba(20, 22, 28, 0.72);
+  border-left: 10px solid #e0a43a;
+  padding: 22px 30px;
+  border-radius: 10px;
+  max-width: 900px;
+  font-size: 32px;
+}
+section.photo .panel h2 { color: #f5c46b; margin: 0 0 8px; font-size: 42px; }
+section.photo strong { color: #f5c46b; }
+
+/* Split slides: picture on one side (Marp ![bg right:45%]) */
+section.split { font-size: 32px; }
+
+/* Lines that appear one by one */
+section ul, section ol { margin-top: 8px; }
+section li { margin: 8px 0; }
+
+/* keep space for subtitles at the bottom */
+section { padding-bottom: 96px; }
+section.lead, section.photo { padding-bottom: 70px; }

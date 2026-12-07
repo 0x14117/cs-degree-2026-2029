@@ -1,0 +1,124 @@
+[Slide 1]  (animation: Intro)
+  teacher: Assalam o Alaikum, Sheryaz. Welcome to your very first lecture. Today we start a journey of four years, and I will walk with you on every step. You do not need to know anything yet. You only need to listen, try, and come back tomorrow. That is enough.
+
+[Slide 2]
+  teacher: Here is our plan for today.
+  -- next line appears --
+  teacher: First, what a computer is, in one simple sentence.
+  -- next line appears --
+  teacher: Second, three small words that explain every computer job: input, process, output.
+  -- next line appears --
+  teacher: Third, the difference between data and information.
+  -- next line appears --
+  teacher: And last, where we find computers in Pakistan, all around you.
+
+[Slide 3]
+  teacher: Now, a story. This story will walk with you through the whole course. Zarak is a boy from a village in Buner. Like you, he is starting university. His grandfather, Baba, was a shepherd in the hills above Daggar. Baba could not read numbers. One evening, Baba gave Zarak an old cloth bag full of small, smooth stones.
+  baba: Baba: When I was young, I could not read numbers. So every morning, when a sheep walked out, I put one stone in this bag.
+  baba: Baba: Every evening, when a sheep came back, I took one stone out. If a stone was left in the bag, I knew one sheep was lost in the hills, and I went to find it.
+
+[Slide 4]  (animation: BagOfStones)
+  teacher: Watch the bag. In the morning, every sheep that goes out puts one stone in. Four sheep, four stones. In the evening, every sheep that comes back takes one stone out. One, two, three sheep come home. But one stone is still in the bag. So Baba knows: one sheep is lost. He takes his stick and walks into the hills.
+
+[Slide 5]
+  teacher: Think about it, Sheryaz. That bag of stones was doing a computer's job. Stones went in. Baba worked on them. And he got an answer: one sheep is missing. Baba was using a computer before he ever saw one. So here is a big question for you. If a bag of stones can count, what is the real difference between a tool and a thinking person? Can a machine ever truly understand what it counts? Keep this question in your mind today. There is no wrong answer.
+
+[Slide 6]
+  teacher: So, what is a computer? Here is the one sentence. Please say it with me. A computer is a machine that takes in data, works on it using instructions, and gives a result. It can also save the data and the result for later. Pause the video now, and say this sentence out loud two times.
+
+[Slide 7]
+  teacher: Let us think of a cook in a kitchen.
+  -- next line appears --
+  teacher: The cook gets rice, meat and salt. The computer gets data: numbers, words, pictures.
+  -- next line appears --
+  teacher: The cook follows a recipe. The computer follows a program. A program is just a list of instructions. In Urdu, we can say:
+  urdu: پروگرام یعنی ہدایات کی فہرست
+  -- next line appears --
+  teacher: The cook cooks the food. The computer processes the data.
+  -- next line appears --
+  teacher: The cook gives you biryani. The computer gives you a result.
+  -- next line appears --
+  teacher: And the cook keeps extra rice in the fridge. The computer stores data for later.
+
+[Slide 8]
+  teacher: A computer is very fast and very exact. But it is not clever by itself. It only does what the program tells it. If the recipe is wrong, the biryani is wrong. In computing we say: garbage in, garbage out. In Urdu:
+  urdu: غلط ڈالو گے تو غلط پاؤ گے
+  teacher: It means: if you give the computer wrong data, it gives you a wrong answer. The computer does not fix your mistakes.
+
+[Slide 9]
+  teacher: Pause and think. One morning, Baba forgot to put a stone in the bag for one sheep. That evening, the bag said: all sheep are home. But one sheep was still lost in the hills. Was the bag wrong? Or was Baba wrong? When a computer gives a wrong answer, who is responsible: the machine, or the person who gave it the data?
+
+[Slide 10]  (animation: IPO)
+  teacher: Now the most important idea of today. Every computer job has the same steps. Input: data goes in.
+  urdu: اِن پُٹ یعنی جو اندر جائے
+  teacher: Process: the computer works on it.
+  urdu: پراسیس یعنی کام کرنا
+  teacher: Output: the result comes out.
+  urdu: آؤٹ پٹ یعنی جو باہر آئے
+  teacher: And storage, where things are saved for later. Watch the calculator. You press seven plus five. It goes in. The calculator adds. Twelve comes out, and it is saved. Draw this picture in your notebook now.
+
+[Slide 11]
+  teacher: Here is another example you know: the ATM machine. Input: your card, your PIN, which is your secret number, and the amount you want. Process: the bank's computer checks your PIN and your balance. Output: cash comes out, and a slip is printed. Storage: the bank saves your new balance. Sending a WhatsApp message is the same. You type, the phone sends, your friend reads, and the chat is saved.
+
+[Slide 12]
+  teacher: Now it is your turn, Sheryaz. Open your notebook. Write input, process and output for three things. One: a mobile phone camera. Two: a digital weighing scale in a shop. Three: a Google search. Pause the video, and take your time.
+
+[Slide 13]  (animation: DataToInformation)
+  teacher: Next, two words that sound the same but are different: data and information. Data is raw facts. Alone, they do not mean much. Forty five, seventy eight, sixty two, ninety, fifty five.
+  urdu: ڈیٹا یعنی کچی معلومات
+  teacher: Information is data that has been processed, so it is useful. The class average is sixty six. The top score is ninety.
+  urdu: انفارمیشن یعنی کام کی معلومات
+  teacher: In Baba's bag, the stones are data. "One sheep is lost" is information. Only the information makes Baba stand up and walk into the hills.
+
+[Slide 14]
+  teacher: Pause and think again. Every day, your phone collects data about you. Where you go. What you watch. How long you look at each picture. Someone, somewhere, turns that data into information. What could they learn about you? And who should be allowed to have it?
+
+[Slide 15]
+  teacher: A computer has five strong points.
+  -- next line appears --
+  teacher: Speed: it can do millions of sums in one second.
+  -- next line appears --
+  teacher: Accuracy: it does not make sum mistakes, if the program and data are right.
+  -- next line appears --
+  teacher: Storage: it can keep thousands of books, photos and songs.
+  -- next line appears --
+  teacher: Diligence: it never gets tired or bored.
+  -- next line appears --
+  teacher: Versatility: one computer can do many different jobs. But a computer cannot think or feel by itself. It cannot decide what is right or wrong.
+
+[Slide 16]
+  teacher: Today, programs like ChatGPT and Claude can write and talk. Does that mean they think? Or are they just a very, very big bag of stones? Keep this question. You will meet it again in your third year, and you will understand it much better then.
+
+[Slide 17]
+  teacher: Where are computers used in Pakistan? Everywhere.
+  -- next line appears --
+  teacher: In banks: ATMs, and mobile apps like JazzCash and Easypaisa.
+  -- next line appears --
+  teacher: In hospitals: patient records and X-ray machines.
+  -- next line appears --
+  teacher: In universities: results, online classes, and the student portal.
+  -- next line appears --
+  teacher: In shops: barcode scanners and bills.
+  -- next line appears --
+  teacher: In government: NADRA ID cards and the passport office.
+
+[Slide 18]
+  teacher: Let us remember today in four lines.
+  -- next line appears --
+  teacher: One. A computer takes input, processes it, gives output, and stores data.
+  -- next line appears --
+  teacher: Two. It follows programs. It is fast and exact, but not clever by itself.
+  -- next line appears --
+  teacher: Three. Data is raw facts. Information is processed, useful data.
+  -- next line appears --
+  teacher: Four. Computers are everywhere.
+
+[Slide 19]
+  teacher: Here is your homework. Walk around your home, your street, or the bazaar. Find five machines that have a computer inside. Hint: phones, ATMs, some fridges, the petrol pump. For each one, write its input, process and output in your notebook. Bring this list to Day 4. And a skill tip: tonight, explain input, process and output to someone in your family, using the ATM. If you can teach it, you understand it.
+
+[Slide 20]
+  teacher: That night, by the fire, Zarak could not stop thinking.
+  zarak: Zarak: Baba, if stones can count sheep, what else can they do? And what is inside the computer at my uncle's shop?
+  baba: Baba: You will find out, my son. Every big road starts with one small step.
+  teacher: Tomorrow, Zarak will find out. So will you. Today you learned what millions of people use every day but never stop to understand. You took the first step, Sheryaz. Tomorrow, take the second one.
+
