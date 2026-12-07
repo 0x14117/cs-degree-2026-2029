@@ -42,25 +42,25 @@ Write the letter of the correct answer.
 (a) read it all carefully from the beginning (b) skim: title, summary, headings, affected versions (c) look up every word you don't know (d) read the acknowledgements
 
 **2.** *Versions 2.0 up to and including 2.8 are affected. Fixed in 2.9.* Which version is **affected**?
-(a) 1.9 (b) 2.8 (c) 2.9 (d) 3.0
+(a) 2.9 (b) 3.0 (c) 1.9 (d) 2.8
 
 **3.** Which sentence is correct?
-(a) *Although MFA was on, but the attacker got in.* (b) *Although MFA was on, the attacker got in.* (c) *Although MFA was on, so the attacker got in.* (d) *Despite of MFA, the attacker got in.*
+(a) *Although MFA was on, the attacker got in.* (b) *Although MFA was on, but the attacker got in.* (c) *Although MFA was on, so the attacker got in.* (d) *Despite of MFA, the attacker got in.*
 
 **4.** Northstar has **one** CEO. Which sentence is punctuated correctly?
 (a) *The CEO who joined in 2024 approved the budget.* (b) *The CEO, who joined in 2024, approved the budget.* (c) *The CEO, that joined in 2024, approved the budget.* (d) *The CEO which joined in 2024 approved the budget.*
 
 **5.** Which sentence is correct?
-(a) *The breach was occurred on Monday.* (b) *The breach occurred on Monday.* (c) *The breach was happened on Monday.* (d) *The breach is occurred on Monday.*
+(a) *The breach was occurred on Monday.* (b) *The breach was happened on Monday.* (c) *The breach occurred on Monday.* (d) *The breach is occurred on Monday.*
 
 **6.** *We'll keep the old server running ____ the migration fails.* (= so that we're ready if it fails)
-(a) unless (b) in case (c) even (d) otherwise
+(a) unless (b) even (c) otherwise (d) in case
 
 **7.** Which is plain English for *We will undertake a review of the configuration prior to deployment*?
-(a) *A review of the configuration will be undertaken before deployment.* (b) *We'll review the configuration before we deploy it.* (c) *The configuration will undergo review prior to deployment.* (d) *Configuration review is to be undertaken.*
+(a) *We'll review the configuration before we deploy it.* (b) *A review of the configuration will be undertaken before deployment.* (c) *The configuration will undergo review prior to deployment.* (d) *Configuration review is to be undertaken.*
 
 **8.** Which Teams message is best?
-(a) *Hi* (b) *Hi Marta, quick one: 40 failed logins on adm-jess from 203.0.113.9 in 10 min. I've blocked the IP. Should I disable the account? Jess is on holiday.* (c) *Hi Marta, are you there?* (d) *URGENT call me*
+(a) *Hi* (b) *Hi Marta, are you there?* (c) *Hi Marta, quick one: 40 failed logins on adm-jess from 203.0.113.9 in 10 min. I've blocked the IP. Should I disable the account? Jess is on holiday.* (d) *URGENT call me*
 
 **9.** Which sentence is about the **code**, not the coder?
 (a) *You didn't test this.* (b) *Who wrote this rubbish?* (c) *The export function doesn't check the user's role.* (d) *Your code is insecure.*

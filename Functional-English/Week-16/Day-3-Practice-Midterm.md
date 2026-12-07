@@ -92,7 +92,7 @@ Marta almost smiled. "You said *utilise*."
 Write the letter of the correct answer.
 
 **1.** You need to find the **fixed version** in a long advisory. You should:
-(a) read every word carefully (b) scan for version numbers and words like *fixed, patched, upgrade* (c) skim the conclusion only (d) read the acknowledgements
+(a) scan for version numbers and words like *fixed, patched, upgrade* (b) read every word carefully (c) skim the conclusion only (d) read the acknowledgements
 
 **2.** *Versions before 6.4.2 are affected.* Which version is **safe**?
 (a) 6.4.0 (b) 6.4.1 (c) 6.4.2 (d) 6.3.9
@@ -101,7 +101,7 @@ Write the letter of the correct answer.
 (a) *The scan finished, however, it found nothing.* (b) *The scan finished. However, it found nothing.* (c) *The scan finished however it found nothing.* (d) *The scan finished, however it found nothing.*
 
 **4.** *Staff ____ work in Finance must use the payment portal.*
-(a) which (b) who (c) whose (d) where
+(a) which (b) whose (c) where (d) who
 
 **5.** Which passive sentence is **evasive**?
 (a) *The server was restarted at 04:00 by the overnight script.* (b) *The email was sent from an address we haven't identified yet.* (c) *Errors were made, and lessons have been learned.* (d) *The laptop was reimaged by IT on Friday.*
