@@ -46,15 +46,17 @@ At lunchtime, Kev put a mug on Bilal's desk without saying anything. It was whit
 
 "For your brews," said Kev. "Since you understand the word now." And he went back to his desk before Bilal could thank him.
 
-At four, Marta came over with her bag on her shoulder and something small in her hand. She put it on his desk.
+At four, Marta came over with her bag on her shoulder.
 
-It was a yellow sticky note. Old, a bit curled at the corners. In her handwriting:
+"Your notebook," she said. "The first page."
+
+He opened it. The yellow sticky note was still there, where she'd moved it in the spring, old and a bit curled at the corners, in her handwriting:
 
 > ***SORRY, COULD YOU SAY THAT AGAIN?***
 
-"You kept it?"
+Marta peeled it off, carefully, and held it for a moment. Then she put it in his hand.
 
-"You threw it in the bin in your second week," said Marta. "I took it out." She looked at it. "You don't need it any more. But Inês will. Give it to her on her first day. And tell her about the hour you pretended."
+"You don't need it any more," she said. "But Inês will. Give it to her on her first day. And tell her about the hour you pretended."
 
 He didn't trust himself to say anything, so he nodded.
 
