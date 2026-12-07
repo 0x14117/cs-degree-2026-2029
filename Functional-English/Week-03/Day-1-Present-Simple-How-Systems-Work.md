@@ -123,7 +123,7 @@ The **-s** has three sounds. You don't need to think about this when you write, 
 | Sound | After | Examples |
 |---|---|---|
 | **/s/** | p, t, k, f | *blocks, accepts, stops, hacks* |
-| **/z/** | most other sounds | *runs, logs, allows, saves, encrypts... (no: encrypts is /s/)* |
+| **/z/** | vowels and b, d, g, l, m, n, r, v | *runs, logs, allows, saves, reads, stores* |
 | **/ɪz/** (an extra syllable) | s, z, sh, ch, x, ge | *pushes, fixes, catches, uses, manages* |
 
 **The extra syllable matters.** *Fix* has one syllable; *fixes* has two: *FIX-iz*. *Use* has one; *uses* has two: *YOO-ziz*.
