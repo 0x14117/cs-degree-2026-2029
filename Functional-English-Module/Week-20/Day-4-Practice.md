@@ -96,7 +96,7 @@ Functions: (1) roadmap (2) moving on (3) giving an example (4) emphasising (5) s
 (b) *Phishing simulation* (click rate fell from 1 in 8 to 1 in 20 after training)
 (c) *Leeds outages* (two outages this year, both caused by power cuts)
 
-**B8 🟠** This slide has 61 words. Rewrite it with a **headline title** and **under 20 words** in total.
+**B8 🟠** This slide has 53 words. Rewrite it with a **headline title** and **under 20 words** in total.
 > **Title:** *Phishing information*
 > *• Phishing is when attackers send emails pretending to be from a trusted organisation in order to trick users*
 > *• These emails often contain links to fake websites or malicious attachments*
