@@ -38,7 +38,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **C12.** The tag copies the **auxiliary** of the sentence: *You're* → *aren't you?*; *has finished* → *hasn't it?* For a negative question, answer the **fact**: if you did it, say ***Yes***, *I did*.
 
-**C13.** Diane is a woman: *she / her*. Articles: *the* office manager; *the* help desk (twice); *the* (or *an*) attacker; most of *the* files; *the* shares. Count: seven.
+**C13.** Diane is a woman: *she / her*. Articles: *the* office manager; *the* help desk (twice); *the* (or *an*) attacker; most of *the* files. *He* and *him* become *she* and *her*. Count: seven.
 
 **C14.** Too humble: many apologies, *just a junior*, *maybe if possible perhaps*. Too strong: *completely useless*, *must... today*, *never*. One of the four is already right.
 

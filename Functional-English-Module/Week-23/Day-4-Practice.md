@@ -162,7 +162,7 @@ Before they ended the call, Hira held up two copies of the sheet of paper, one i
 (c) Marta asks: *"You didn't send the draft to Priya?"* You **did** send it. What do you say?
 
 **C13 🟡** Correct the **articles** and ***he / she*** in this paragraph. (The Leeds office manager is Diane.) There are **seven** mistakes.
-> *Office manager in Leeds noticed renamed files at about 15:00. He rang help desk at 15:03, and help desk told him to unplug her laptop. Attacker had already encrypted most of files on shares.*
+> *Office manager in Leeds noticed renamed files at about 15:00. He rang help desk at 15:03, and help desk told him to unplug her laptop. Attacker had already encrypted most of files on the shares.*
 
 **C14 🟡** Is each sentence **too humble** (H), **too strong** (S) or **about right** (R)? Rewrite the H and S sentences.
 (a) *Sorry to disturb, I am just a junior, but maybe if possible we could perhaps look at the exceptions?*
