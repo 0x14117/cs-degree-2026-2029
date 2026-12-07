@@ -15,6 +15,10 @@ Lecture notes and practical labs for my BSc (Hons) Cyber Security degree at Live
 | --- | --- | --- | --- |
 | Python | [Python Mastery](Python-Module/) (beginner to professional, self-paced) | 3 | 3 |
 
+## Experimental
+
+- [Experimental](Experimental/): test of turning lectures into slides (Marp) and narrated videos (Kokoro voice + FFmpeg), all free tools.
+
 ## Folder layout
 
 ```text
